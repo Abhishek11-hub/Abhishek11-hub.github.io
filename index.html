@@ -1,0 +1,1919 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords"
+    content="Abhishek Yadav, portfolio, Full Stack Developer, Web Developer, MERN, React, Node.js, AI, Mumbai, IT student" />
+  <meta name="description" content="Abhishek Yadav - Aspiring Full Stack Developer & IT student based in Mumbai. Portfolio, projects, skills, experience and achievements." />
+  <!-- Custom CSS -->
+
+  <!-- Preconnect to third-party origins so the browser can start the
+       connection (DNS+TLS) early instead of waiting until each resource
+       is discovered, which shaves noticeable time off first paint. -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://cdn.simpleicons.org" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Favicon -->
+  <!-- defer: not needed until the loader/robot animations run, so it must
+       not block HTML parsing/first paint -->
+  <script defer src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <link id="favicon" rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <title>Abhishek Yadav | Full Stack Developer Portfolio</title>
+
+  <!-- PWA: install metadata -->
+  <meta name="theme-color" content="#2563eb">
+  <link rel="apple-touch-icon" href="/assets/favicon.svg">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Abhishek">
+
+  <script defer src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.3.11/bundled/lenis.min.js"></script>
+  <script type="module" crossorigin src="./assets/main.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<style id="clean-white-theme">
+  :root{--accent:#2563eb;--accent2:#7c3aed;}
+  body{background:#ffffff !important;color:#0f172a !important;}
+  body.dark-mode{background:#0b1020 !important;color:#e5e7eb !important;}
+  .about{background:#ffffff !important;}
+  .about .about-bg-anim{display:none !important;}
+  #about:after,#about:before{display:none !important;}
+  .about .row .image img.tilt{-webkit-filter:grayscale(0%) !important;filter:grayscale(0%) !important;}
+  .about .row .content{color:#334155 !important;}
+  .about .row .content h3{color:#0f172a !important;text-shadow:none !important;}
+  .about .row .content .tag{color:#2563eb !important;}
+  .about .row .content p{color:#475569 !important;text-transform:none !important;}
+  .about .row .content .box-container .box{background:#f8fafc !important;border:1px solid #e2e8f0 !important;}
+  .about .row .content .box-container .box p{color:#475569 !important;text-transform:none !important;}
+  .about .row .content .box-container .box p span{color:#0f172a !important;}
+  .education{background:#ffffff !important;}
+  .education .heading,.education .heading .white-text{color:#0f172a !important;}
+  .education .qoute{color:#475569 !important;}
+  .education .box-container .box{background:#ffffff !important;border:1px solid #e2e8f0 !important;box-shadow:0 10px 30px rgba(2,6,23,.06) !important;width:68% !important;max-width:920px !important;margin-top:1.4rem !important;}
+  .education .box-container .box .content{color:#475569 !important;padding:1.6rem 2rem !important;}
+  .education .box-container .box .content h3{color:#0f172a !important;font-size:2.1rem !important;}
+  .education .box-container .box .content h4{color:#2563eb !important;font-size:1.5rem !important;}
+  .education .box-container .box .content p{color:#334155 !important;text-transform:none !important;font-size:1.55rem !important;}
+  @media(max-width:600px){
+    .education .box-container .box{width:100% !important;max-width:none !important;}
+    .education .box-container .box .content{padding:1.2rem 1.4rem !important;}
+  }
+  .tech-stack-section{background:#ffffff !important;}
+  .tech-stack-section .section-title .tech{color:#0f172a !important;}
+  .tech-stack-section:before{background:radial-gradient(circle at 15% 25%,rgba(37,99,235,.10),transparent 55%),radial-gradient(circle at 85% 75%,rgba(124,58,237,.10),transparent 55%) !important;}
+  .tech-stack-section .particle{background:#2563eb !important;box-shadow:0 0 6px 1px rgba(37,99,235,.5) !important;}
+  .tech-stack-section .tech-icon{background:linear-gradient(160deg,#fff,#f1f5f9) !important;border:1px solid #e2e8f0 !important;box-shadow:0 8px 22px rgba(2,6,23,.08) !important;}
+  .tech-stack-section .tech-name{color:#334155 !important;}
+  .experience{background:#ffffff !important;box-shadow:none !important;}
+  .experience .timeline:after{background:#e2e8f0 !important;}
+  .experience .container:after{background:#ffffff !important;border-color:#2563eb !important;}
+  .experience .content{background-color:#f1f5f9 !important;}
+  .experience .content .desc h3{color:#0f172a !important;}
+  .experience .content .desc p{color:#475569 !important;}
+  .github-section{background:#ffffff !important;border:none !important;border-top:2px solid #e2e8f0 !important;border-radius:0 !important;}
+  .contact{background:#f8fafc !important;}
+  .globe-card{display:flex;align-items:center;justify-content:center;}
+  .globe-card img.static-globe{width:100%;max-width:360px;height:auto;display:block;}
+  .achievements{background:#121212 !important;padding:5rem 6vw !important;border-top:2px solid #334155 !important;}
+  .achievements .heading{text-align:center;color:#ffffff !important;}
+  .achievements .heading i{color:#93c5fd !important;font-size:2rem;}
+  .achievements .heading span{color:#ffffff !important;}
+  .achievements .ach-sub{text-align:center;color:#cbd5e1;font-size:1.7rem;margin-bottom:3rem;}
+  .ach-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;max-width:1150px;margin:0 auto;}
+  .ach-card{background:#1e1e1e !important;border:1px solid #333 !important;border-radius:16px;padding:2.4rem;box-shadow:0 10px 30px rgba(0,0,0,.35) !important;transition:.25s;}
+  .ach-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.45) !important;border-color:#60a5fa !important;}
+  .ach-card .ach-year{display:inline-block;font-size:1.2rem;font-weight:700;color:#93c5fd !important;background:#1e3a5f !important;border-radius:999px;padding:.3rem 1rem;margin-bottom:1rem;letter-spacing:.05rem;}
+  .ach-card h3{font-size:1.9rem;color:#ffffff !important;margin-bottom:.8rem;line-height:1.3;}
+  .ach-card p{font-size:1.4rem;color:#d1d5db !important;line-height:1.6;}
+  .connect-section{padding:5rem 6vw !important;background:#f8fafc !important;}
+  .connect-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem;max-width:1050px;margin:0 auto;}
+  .connect-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:3rem 2rem;text-decoration:none;transition:.25s;box-shadow:0 10px 30px rgba(2,6,23,.05);}
+  .connect-card:hover{transform:translateY(-6px);border-color:#bfdbfe;box-shadow:0 18px 40px rgba(37,99,235,.15);}
+  .connect-card svg{width:44px;height:44px;fill:#0f172a;}
+  .connect-card:hover svg{fill:#2563eb;}
+  .connect-card h3{font-size:2rem;color:#0f172a;margin:0;}
+  .connect-card p{font-size:1.35rem;color:#64748b;margin:0;text-align:center;}
+  .connect-card .connect-arrow{font-size:1.4rem;color:#2563eb;font-weight:700;}
+  .contact .container .content form button{background:#2563eb;}
+  @media(max-width:768px){.ach-grid,.connect-grid{grid-template-columns:1fr;}}
+
+  /* ===== dark mode overrides for clean-white-theme ===== */
+  body.dark-mode .about{background:#121212 !important;}
+  body.dark-mode .about .row .content{color:#e5e7eb !important;}
+  body.dark-mode .about .row .content h3{color:#ffffff !important;text-shadow:none !important;}
+  body.dark-mode .about .row .content .tag{color:#60a5fa !important;}
+  body.dark-mode .about .row .content p{color:#d1d5db !important;}
+  body.dark-mode .about .row .content .box-container .box{background:#1e1e1e !important;border:1px solid #333 !important;}
+  body.dark-mode .about .row .content .box-container .box p{color:#d1d5db !important;}
+  body.dark-mode .about .row .content .box-container .box p span{color:#ffffff !important;}
+
+  body.dark-mode .education{background:#121212 !important;}
+  body.dark-mode .education .heading,body.dark-mode .education .heading span,body.dark-mode .education .heading .white-text{color:#ffffff !important;}
+  body.dark-mode .education .qoute{color:#d1d5db !important;}
+  body.dark-mode .education .box-container .box{background:#1e1e1e !important;border:1px solid #333 !important;box-shadow:0 10px 30px rgba(0,0,0,.35) !important;}
+  body.dark-mode .education .box-container .box .content{color:#d1d5db !important;}
+  body.dark-mode .education .box-container .box .content h3{color:#ffffff !important;}
+  body.dark-mode .education .box-container .box .content p{color:#d1d5db !important;}
+  body.dark-mode .education .box-container .box .content h4{color:#60a5fa !important;}
+
+  body.dark-mode .tech-stack-section{background:#121212 !important;}
+  body.dark-mode .tech-stack-section .section-title .tech{color:#ffffff !important;}
+  body.dark-mode .tech-stack-section .section-title .stack{color:#d4af37 !important;}
+  body.dark-mode .tech-stack-section .tech-icon{background:linear-gradient(160deg,#1f1f1f,#2a2a2a) !important;border:1px solid #3a3a3a !important;box-shadow:0 8px 22px rgba(0,0,0,.35) !important;}
+  body.dark-mode .tech-stack-section .tech-name{color:#e5e7eb !important;}
+
+  body.dark-mode .experience{background:#121212 !important;}
+  body.dark-mode .experience .timeline:after{background:#334155 !important;}
+  body.dark-mode .experience .container:after{background:#1e1e1e !important;border-color:#60a5fa !important;color:#e5e7eb !important;}
+  body.dark-mode .experience .content{background-color:#1e1e1e !important;border:1px solid #333 !important;}
+  body.dark-mode .experience .content .tag h2{color:#60a5fa !important;}
+  body.dark-mode .experience .content .desc h3{color:#ffffff !important;}
+  body.dark-mode .experience .content .desc p{color:#d1d5db !important;}
+
+  body.dark-mode .achievements{background:#121212 !important;border-top:2px solid #334155 !important;}
+  body.dark-mode .achievements .heading,body.dark-mode .achievements .heading span{color:#ffffff !important;}
+  body.dark-mode .achievements .ach-sub{color:#cbd5e1 !important;}
+  body.dark-mode .ach-card{background:#1e1e1e !important;border:1px solid #333 !important;box-shadow:0 10px 30px rgba(0,0,0,.35) !important;}
+  body.dark-mode .ach-card .ach-year{color:#93c5fd !important;background:#1e3a5f !important;}
+  body.dark-mode .ach-card h3{color:#ffffff !important;}
+  body.dark-mode .ach-card p{color:#d1d5db !important;}
+
+  body.dark-mode .github-section{background:#121212 !important;border:none !important;border-top:2px solid #334155 !important;}
+  body.dark-mode .github-title i{color:#ffffff !important;}
+  body.dark-mode .github-title .first{color:#ffffff !important;}
+  body.dark-mode .github-section .heading,body.dark-mode .github-section .heading span{color:#ffffff !important;}
+
+  body.dark-mode .connect-section{background:#0f172a !important;}
+  body.dark-mode .connect-section .heading,body.dark-mode .connect-section .heading span{color:#ffffff !important;}
+  body.dark-mode .connect-card{background:#1e1e1e !important;border:1px solid #333 !important;box-shadow:0 10px 30px rgba(0,0,0,.35) !important;}
+  body.dark-mode .connect-card svg{fill:#e5e7eb !important;}
+  body.dark-mode .connect-card:hover svg{fill:#60a5fa !important;}
+  body.dark-mode .connect-card h3{color:#ffffff !important;}
+  body.dark-mode .connect-card p{color:#d1d5db !important;}
+  body.dark-mode .connect-card .connect-arrow{color:#60a5fa !important;}
+
+  body.dark-mode .contact{background:#121212 !important;}
+  body.dark-mode .contact .heading,body.dark-mode .contact .heading span{color:#ffffff !important;}
+</style>
+</head>
+
+<body oncontextmenu="return false">
+  <!-- Scroll Progress Bar -->
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+  <!-- Loader -->
+  <!-- Loader -->
+  <div class="loader">
+    <lottie-player id="rocket" src="./assets/images/loader.json" background="transparent" speed="1.3"
+      style="width:300px; height:300px;" loop autoplay>
+    </lottie-player>
+  </div>
+
+  <!-- navbar starts -->
+  <header>
+    <a href="/" class="logo">
+      <img src="./assets/profile.png" alt="Logo" style="height: 54px; width:54px; border-radius:50%; object-fit:cover; vertical-align: middle;">
+      Abhishek
+    </a>
+
+    <div id="menu" class="fas fa-bars"></div>
+    <nav class="navbar">
+      <ul>
+        <li><a class="active hoverable" href="#home">Home</a></li>
+        <li><a class="hoverable" href="#about">About</a></li>
+        <li><a class="hoverable" href="#skills">Skills</a></li>
+        <li><a class="hoverable" href="#education">Education</a></li>
+        <li><a class="hoverable" href="#work">Projects</a></li>
+        <li><a class="hoverable" href="#experience">Experience</a></li>
+        <li><a class="hoverable" href="#achievements">Achievements</a></li>
+        <li><a class="hoverable" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- 🌗 Dark Mode Toggle -->
+    <div class="dark_mode">
+      <label class="theme-switch">
+        <input type="checkbox" id="darkmode-toggle">
+        <div class="track">
+          <div class="thumb">
+            <div class="sun"></div>
+            <div class="moon"></div>
+          </div>
+          <div class="clouds">
+            <div class="cloud"></div>
+            <div class="cloud"></div>
+          </div>
+          <div class="stars">
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+            <div class="star"></div>
+          </div>
+        </div>
+      </label>
+      <!-- 🎵 Music Toggle Button -->
+      <!-- 🎵 Music Button (Spotify Style) -->
+      <div class="music-btn" onclick="toggleMusic(this)">
+        <i class="fas fa-play"></i>
+        <span class="music-tooltip">Auto Scroll &amp; Music</span>
+      </div>
+    </div>
+    <!-- preload="none": this 695KB mp3 should only be fetched once the user
+         actually presses play, not on initial page load -->
+    <audio id="bgMusic" src="./assets/images/virus.mp3" loop preload="none"></audio>
+  </header>
+  <!-- navbar ends -->
+
+
+  <!-- hero section starts -->
+  <section class="home" id="home">
+    <div id="particles-js"></div>
+    <div class="content">
+      <h2>Hi There,<br /> I'm Abhishek <span>Yadav</span></h2>
+      <p>i am into <span class="typing-text"></span></p>
+      <a href="#about" class="btn hoverable">
+        <span>About <span class="gradient-text">Me</span></span>
+        <i class="fas fa-arrow-circle-down"></i>
+      </a>
+
+      <div class="socials">
+        <ul class="social-icons">
+          <li><a class="github hoverable" aria-label="GitHub" href="https://github.com/Abhishek11-hub" target="_blank"><i class="fab fa-github"></i></a></li>
+          <li><a class="linkedin hoverable" aria-label="LinkedIn" href="https://www.linkedin.com/in/abhishekyadav2611/" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+          <li><a class="Email hoverable" aria-label="Email" href="https://mail.google.com/mail/?view=cm&fs=1&to=abhishekcoe2611@gmail.com&su=Hello%20Abhishek" target="_blank" rel="noopener"><i class="fas fa-envelope"></i></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="spline-container">
+      <canvas id="canvas3d"></canvas>
+    </div>
+  </section>
+  <!-- hero section ends -->
+  <!-- about section starts -->
+  <style>
+    .about .about-bg-anim {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      background: #2f0024;
+      pointer-events: none;
+    }
+
+    .about .about-bg-anim::before,
+    .about .about-bg-anim::after {
+      content: '';
+      position: absolute;
+      top: -30%;
+      width: 55%;
+      height: 160%;
+      background: radial-gradient(circle at center, rgba(150, 0, 120, .5), rgba(47, 0, 36, 0) 70%);
+      filter: blur(45px);
+      will-change: transform;
+      transform: translateX(0) translateZ(0);
+      animation: aboutGlowMove 14s ease-in-out infinite;
+    }
+
+    .about .about-bg-anim::before {
+      left: -20%;
+    }
+
+    .about .about-bg-anim::after {
+      left: -20%;
+      animation-delay: -7s;
+      background: radial-gradient(circle at center, rgba(80, 0, 90, .45), rgba(47, 0, 36, 0) 70%);
+    }
+
+    @keyframes aboutGlowMove {
+      0% {
+        transform: translateX(0) translateZ(0);
+      }
+
+      50% {
+        transform: translateX(220%) translateZ(0);
+      }
+
+      100% {
+        transform: translateX(0) translateZ(0);
+      }
+    }
+
+    .about .heading,
+    .about .row {
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .about .about-bg-anim::before,
+      .about .about-bg-anim::after {
+        animation: none;
+      }
+    }
+
+    /* Music button hover tooltip */
+    .music-btn {
+      position: relative;
+    }
+
+    .music-btn .music-tooltip {
+      position: absolute;
+      top: 130%;
+      right: 0;
+      transform: translateY(-4px);
+      background: rgba(0, 0, 0, 0.75);
+      color: #fff;
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      white-space: nowrap;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity .2s ease, transform .2s ease;
+      z-index: 10;
+    }
+
+    .music-btn:hover .music-tooltip,
+    .music-btn:focus-visible .music-tooltip {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+  </style>
+  <section class="about" id="about">
+    <!-- Lightweight CSS background: dark base + GPU-composited moving glow (no JS, no image assets) -->
+    <div class="about-bg-anim"></div>
+
+    <h2 class="heading"><i class="fas fa-user-alt"></i> About <span>Me</span></h2>
+
+    <div class="row">
+
+      <div class="image">
+        <img draggable="false" class="tilt" src="./assets/profile.png" alt="Abhishek Yadav">
+      </div>
+      <div class="content">
+        <h3>I'm Abhishek</h3>
+        <span class="tag">Full Stack Developer</span>
+
+        <p>I am a B.E. Information Technology student at Theem College of Engineering, passionate about Full Stack Development, Cybersecurity, and Software Technologies. I enjoy building innovative projects and solving real-world problems through technology. I have hands-on experience with modern web technologies and backend development. I am also interested in AI/ML, application security, and data protection. I continuously strive to learn new skills and grow as a well-rounded technology professional.</p>
+
+        <div class="box-container">
+          <div class="box">
+            <p><span> email : </span> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abhishekcoe2611@gmail.com&su=Hello%20Abhishek" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">abhishekcoe2611@gmail.com</a></p>
+            <p><span> place : </span> Mumbai, Maharashtra - 400103</p>
+          </div>
+        </div>
+
+        <div class="resumebtn hoverable">
+          <a href="https://drive.google.com/file/d/19nv1Z5fU26R_GnZDYWTMV8BjP19a_bGj/view?usp=drive_link" target="_blank"
+            class="btn"><span>Resume</span>
+            <i class="fas fa-chevron-right"></i>
+          </a>
+        </div>
+
+
+
+      </div>
+    </div>
+  </section>
+  <!-- about section ends -->
+
+  <!-- skills section starts -->
+  <style>
+    /* ===== Tech Stack (categorized grid) ===== */
+    .tech-stack-section {
+      overflow: hidden;
+      isolation: isolate;
+      position: relative;
+      background: #f0ede6 !important;
+      padding: 90px 0 !important;
+    }
+
+    body.dark-mode .tech-stack-section {
+      background: #121212 !important;
+    }
+
+    .tech-stack-section:before {
+      content: "" !important;
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 15% 25%, rgba(212, 175, 55, .16) 0%, transparent 55%),
+        radial-gradient(circle at 85% 75%, rgba(212, 175, 55, .14) 0%, transparent 55%) !important;
+    }
+
+    .tech-stack-section .section-title {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      margin-bottom: 44px;
+    }
+
+    .tech-stack-section .section-title .tech {
+      color: #2f2417;
+    }
+
+    .tech-stack-section .particle {
+      background: #d4af37 !important;
+      box-shadow: 0 0 6px 1px rgba(212, 175, 55, .6);
+      opacity: .55 !important;
+    }
+
+    .tech-categories {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 34px;
+    }
+
+    .tech-category {
+      width: 100%;
+    }
+
+    .tech-category-title {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #2f2417;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(120, 90, 30, .15);
+      text-align: center;
+    }
+
+    body.dark-mode .tech-category-title {
+      color: #e8e2d4;
+      border-bottom-color: rgba(255, 255, 255, .1);
+    }
+
+    .tech-category-title i {
+      color: #d4af37;
+      font-size: 1.6rem;
+    }
+
+    .tech-chips {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    .tech-chip {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 118px;
+      flex: 0 0 118px;
+      min-height: 108px;
+      padding: 18px 12px;
+      background: rgba(255, 255, 255, .82);
+      border: 1px solid rgba(120, 90, 30, .15);
+      border-radius: 16px;
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #334155;
+      text-align: center;
+      transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+    }
+
+    .tech-chip:hover {
+      transform: translateY(-4px);
+      border-color: rgba(212, 175, 55, .6);
+      box-shadow: 0 10px 24px rgba(120, 90, 30, .2);
+    }
+
+    body.dark-mode .tech-chip {
+      background: rgba(255, 255, 255, .06);
+      border-color: rgba(255, 255, 255, .1);
+      color: #d8d8d8;
+    }
+
+    .tech-chip-badge {
+      position: relative;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 auto;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, .15);
+    }
+
+    .tech-chip-badge i {
+      font-size: 20px;
+    }
+
+    .tech-chip-logo {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .tech-chip-fallback {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .2px;
+      line-height: 1;
+    }
+
+    .tech-chip-name {
+      font-size: 1.3rem;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .tech-chip-badge.has-logo .tech-chip-fallback {
+      display: none;
+    }
+
+    @media (max-width: 600px) {
+      .tech-categories {
+        gap: 26px;
+        padding: 0 16px;
+      }
+
+      .tech-chips {
+        gap: 10px;
+      }
+
+      .tech-chip {
+        width: 92px;
+        flex: 0 0 92px;
+        min-height: 96px;
+        padding: 14px 8px;
+        gap: 8px;
+      }
+
+      .tech-chip-badge {
+        width: 38px;
+        height: 38px;
+      }
+
+      .tech-stack-section .particle {
+        display: none;
+      }
+    }
+  </style>
+
+  <section class="tech-stack-section" id="skills">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+
+    <h2 class="section-title">
+      <span class="tech">Tech</span> <span class="stack">Stack</span>
+    </h2>
+
+    <div class="tech-categories" id="techCategories"></div>
+  </section>
+
+  <script>
+    /* Categorized tech stack. Each chip shows the brand logo (Simple Icons CDN)
+       on a colored badge, with an initials / icon fallback if it cannot load. */
+    (function renderTechStack() {
+      var DATA = [
+        { cat: 'Languages', icon: 'fa-code', items: [
+          { n: 'HTML5', s: 'html5', c: 'E34F26' },
+          { n: 'CSS3', s: 'css', c: '1572B6' },
+          { n: 'JavaScript', s: 'javascript', c: 'F7DF1E' },
+          { n: 'TypeScript', s: 'typescript', c: '3178C6' },
+          { n: 'Python', s: 'python', c: '3776AB' },
+          { n: 'SQL', c: '4479A1', i: 'SQL' }
+        ] },
+        { cat: 'Frontend', icon: 'fa-laptop-code', items: [
+          { n: 'React.js', s: 'react', c: '61DAFB' },
+          { n: 'Angular', s: 'angular', c: 'DD0031' },
+          { n: 'Next.js', s: 'nextdotjs', c: '000000' },
+          { n: 'Tailwind CSS', s: 'tailwindcss', c: '06B6D4' },
+          { n: 'Bootstrap', s: 'bootstrap', c: '7952B3' },
+          { n: 'Framer Motion', s: 'framer', c: '0055FF' }
+        ] },
+        { cat: 'Backend', icon: 'fa-server', items: [
+          { n: 'Node.js', s: 'nodedotjs', c: '339933' },
+          { n: 'Express.js', s: 'express', c: '000000' },
+          { n: 'NestJS', s: 'nestjs', c: 'E0234E' },
+          { n: 'Spring Boot', s: 'springboot', c: '6DB33F' },
+          { n: 'FastAPI', s: 'fastapi', c: '009688' },
+          { n: 'Django', s: 'django', c: '092E20' }
+        ] },
+        { cat: 'Databases', icon: 'fa-database', items: [
+          { n: 'MySQL', s: 'mysql', c: '4479A1' },
+          { n: 'MongoDB', s: 'mongodb', c: '47A248' },
+          { n: 'PostgreSQL', s: 'postgresql', c: '4169E1' },
+          { n: 'SQLite', s: 'sqlite', c: '003B57' },
+          { n: 'Redis', s: 'redis', c: 'DC382D' },
+          { n: 'Firebase', s: 'firebase', c: 'FFCA28' },
+          { n: 'Supabase', s: 'supabase', c: '3FCF8E' }
+        ] },
+        { cat: 'Authentication & Security', icon: 'fa-user-shield', items: [
+          { n: 'JWT', s: 'jsonwebtokens', c: '000000' },
+          { n: 'HTTPS', c: '2F5FFF', fa: 'fa-lock' },
+          { n: 'Auth.js', c: '7C3AED', fa: 'fa-user-check' },
+          { n: 'Authentication', c: '2563EB', fa: 'fa-user-lock' },
+          { n: 'Authorization', c: '0EA5E9', fa: 'fa-key' }
+        ] },
+        { cat: 'API & Real-time', icon: 'fa-plug', items: [
+          { n: 'REST API', c: '16A34A', fa: 'fa-exchange-alt' },
+          { n: 'GraphQL', s: 'graphql', c: 'E10098' },
+          { n: 'WebSocket', c: 'F59E0B', fa: 'fa-bolt' },
+          { n: 'Socket.IO', s: 'socketdotio', c: '010101' },
+          { n: 'Swagger', s: 'swagger', c: '85EA2D' },
+          { n: 'Postman', s: 'postman', c: 'FF6C37' }
+        ] },
+        { cat: 'AI / Machine Learning', icon: 'fa-brain', items: [
+          { n: 'NumPy', s: 'numpy', c: '013243' },
+          { n: 'Pandas', s: 'pandas', c: '150458' },
+          { n: 'Matplotlib', u: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg', c: 'FFFFFF' },
+          { n: 'Scikit-learn', s: 'scikitlearn', c: 'F7931E' },
+          { n: 'TensorFlow', s: 'tensorflow', c: 'FF6F00' },
+          { n: 'PyTorch', s: 'pytorch', c: 'EE4C2C' },
+          { n: 'OpenCV', s: 'opencv', c: '5C3EE8' },
+          { n: 'Hugging Face', s: 'huggingface', c: 'FFD21E' },
+          { n: 'LangChain', s: 'langchain', c: '1C3C3C' },
+          { n: 'OpenAI API', c: '10A37F', fa: 'fa-robot' },
+          { n: 'OpenRouter AI', c: '6467F2', fa: 'fa-route' },
+          { n: 'Ollama', s: 'ollama', c: '000000' },
+          { n: 'Jupyter Notebook', s: 'jupyter', c: 'F37626' }
+        ] },
+        { cat: 'Cybersecurity', icon: 'fa-shield-alt', items: [
+          { n: 'Application Security', c: 'DC2626', fa: 'fa-shield-alt' },
+          { n: 'Data Protection', c: '0D9488', fa: 'fa-lock' },
+          { n: 'Secure Authentication', c: '2563EB', fa: 'fa-fingerprint' },
+          { n: 'Web Security', c: '7C3AED', fa: 'fa-globe' }
+        ] },
+        { cat: 'Cloud & Deployment', icon: 'fa-cloud', items: [
+          { n: 'AWS', u: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg', c: 'FFFFFF' },
+          { n: 'Vercel', s: 'vercel', c: '000000' },
+          { n: 'Netlify', s: 'netlify', c: '00C7B7' },
+          { n: 'Render', s: 'render', c: '000000' },
+          { n: 'Firebase', s: 'firebase', c: 'FFCA28' }
+        ] },
+        { cat: 'DevOps & Infrastructure', icon: 'fa-cogs', items: [
+          { n: 'Docker', s: 'docker', c: '2496ED' },
+          { n: 'Jenkins', s: 'jenkins', c: 'D24939' },
+          { n: 'Linux', s: 'linux', c: 'FCC624' },
+          { n: 'Kubernetes', s: 'kubernetes', c: '326CE5' },
+          { n: 'Terraform', s: 'terraform', c: '7B42BC' },
+          { n: 'Ansible', s: 'ansible', c: 'EE0000' },
+          { n: 'Prometheus', s: 'prometheus', c: 'E6522C' },
+          { n: 'Grafana', s: 'grafana', c: 'F46800' }
+        ] },
+        { cat: 'Development Tools', icon: 'fa-tools', items: [
+          { n: 'Git', s: 'git', c: 'F05032' },
+          { n: 'GitHub', s: 'github', c: '181717' },
+          { n: 'VS Code', u: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg', c: 'FFFFFF' }
+        ] },
+        { cat: 'Design & Documentation', icon: 'fa-paint-brush', items: [
+          { n: 'Figma', s: 'figma', c: 'F24E1E' },
+          { n: 'Canva', u: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg', c: 'FFFFFF' },
+          { n: 'PlantUML', c: '2563EB', fa: 'fa-project-diagram' }
+        ] }
+      ];
+
+      function luminance(hex) {
+        var r = parseInt(hex.substr(0, 2), 16) / 255;
+        var g = parseInt(hex.substr(2, 2), 16) / 255;
+        var b = parseInt(hex.substr(4, 2), 16) / 255;
+        function ch(v) { return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }
+        return 0.2126 * ch(r) + 0.7152 * ch(g) + 0.0722 * ch(b);
+      }
+
+      function initials(name) {
+        var words = name.replace(/[^A-Za-z0-9 ]/g, ' ').trim().split(/\s+/);
+        if (words.length > 1) { return (words[0].charAt(0) + words[1].charAt(0)).toUpperCase(); }
+        return name.replace(/[^A-Za-z0-9]/g, '').slice(0, 2).toUpperCase();
+      }
+
+      function chip(item) {
+        var color = item.c || '475569';
+        var iconColor = luminance(color) > 0.55 ? '111111' : 'ffffff';
+        var inner;
+        if (item.s || item.u) {
+          var src = item.u || ('https://cdn.simpleicons.org/' + item.s + '/' + iconColor);
+          inner = '<span class="tech-chip-fallback">' + (item.i || initials(item.n)) + '</span>' +
+                  '<img class="tech-chip-logo" alt="" loading="lazy" src="' + src + '">';
+        } else if (item.fa) {
+          inner = '<i class="fas ' + item.fa + '"></i>';
+        } else {
+          inner = '<span class="tech-chip-fallback">' + (item.i || initials(item.n)) + '</span>';
+        }
+        return '<span class="tech-chip" title="' + item.n + '">' +
+                 '<span class="tech-chip-badge" style="background:#' + color + ';color:#' + iconColor + '">' + inner + '</span>' +
+                 '<span class="tech-chip-name">' + item.n + '</span>' +
+               '</span>';
+      }
+
+      var root = document.getElementById('techCategories');
+      if (!root) { return; }
+
+      root.innerHTML = DATA.map(function (group) {
+        return '<div class="tech-category">' +
+                 '<h3 class="tech-category-title"><i class="fas ' + group.icon + '"></i>' + group.cat + '</h3>' +
+                 '<div class="tech-chips">' + group.items.map(chip).join('') + '</div>' +
+               '</div>';
+      }).join('');
+
+      root.querySelectorAll('.tech-chip-logo').forEach(function (img) {
+        var badge = img.parentElement;
+        img.addEventListener('load', function () { badge.classList.add('has-logo'); });
+        img.addEventListener('error', function () { img.remove(); });
+        if (img.complete && img.naturalWidth > 0) { badge.classList.add('has-logo'); }
+      });
+    })();
+  </script>
+  <!-- skills section ends -->
+
+
+  <!-- education section starts -->
+  <section class="education" id="education">
+
+    <h1 class="heading">
+      <i class="fas fa-graduation-cap"></i>
+      <span class="white-text">My</span> <span>Education</span>
+    </h1>
+
+    <p class="qoute">Education is not the learning of facts, but the training of the mind to think.</p>
+
+    <div class="box-container">
+
+      <div class="box">
+        <div class="image">
+          <img draggable="false" src="./assets/images/educat/tce.svg" alt="Theem College of Engineering">
+        </div>
+        <div class="content">
+          <h3>Bachelor of Engineering (B.E.) - Information Technology</h3>
+          <p>Theem College of Engineering, Boisar - University of Mumbai</p>
+          <h4>2024 - 2028 | Pursuing</h4>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="image">
+          <img draggable="false" src="./assets/images/educat/hsc.svg" alt="R.R. International College">
+        </div>
+        <div class="content">
+          <h3>Higher Secondary Certificate (HSC) - Science</h3>
+          <p>R.R. International College of Commerce and Science</p>
+          <h4>2022 - 2024 | Completed</h4>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="image">
+          <img draggable="false" src="./assets/images/educat/ssc.svg" alt="St. Francis D'Assisi High School">
+        </div>
+        <div class="content">
+          <h3>Secondary School Certificate (SSC)</h3>
+          <p>St. Francis D'Assisi High School</p>
+          <h4>2012 - 2022 | Completed</h4>
+        </div>
+      </div>
+
+    </div>
+    </section>
+  <!-- education section ends -->
+
+
+  <!-- work project section starts -->
+  <section class="work" id="work">
+
+    <h2 class="heading"><i class="fas fa-laptop-code"></i> Projects <span>Made</span></h2>
+
+    <div class="box-container">
+
+    </div>
+
+    <div class="viewall">
+      <a href="./projects/" class="btn hoverable"><span>View All</span>
+        <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+
+  </section>
+  <!-- work project section ends -->
+
+  <!-- experience section starts -->
+  <style>
+    body:not(.dark-mode) .experience { background: #ffffff !important; box-shadow: none !important; }
+  </style>
+  <section class="experience" id="experience">
+
+    <h1 class="heading">
+      <i class="fas fa-briefcase"></i> <span>Experience</span>
+    </h1>
+
+
+    <div class="timeline">
+
+      <div class="container right">
+        <div class="content">
+          <div class="tag">
+            <h2>Web Development Intern</h2>
+          </div>
+          <div class="desc">
+            <h3>Oasis Infobyte (OIBSIP)</h3>
+            <p>Web Development &amp; Designing - Level 1</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container left">
+        <div class="content">
+          <div class="tag">
+            <h2>Aspiring Full Stack Developer</h2>
+          </div>
+          <div class="desc">
+            <h3>Personal Projects &amp; Continuous Learning</h3>
+            <p>Building full-stack &amp; AI-powered applications</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    </section>
+  <!-- experience section ends -->
+  <!-- achievements section starts -->
+  <section class="achievements" id="achievements">
+    <h2 class="heading"><i class="fas fa-trophy"></i> My <span>Achievements</span></h2>
+    <p class="ach-sub">Hackathons, competitions &amp; recognitions</p>
+    <div class="ach-grid">
+      <div class="ach-card">
+        <span class="ach-year">2026</span>
+        <h3>1st Runner-Up - Innovation 3.0 (Web Development)</h3>
+        <p>Interdepartmental Project Competition, Dept. of IT Engineering, THEEM College of Engineering, in association with CSI Student Chapter, IQAC and IIC. - 13-15 October 2026</p>
+      </div>
+      <div class="ach-card">
+        <span class="ach-year">2026</span>
+        <h3>Participant - NEOFuture Hackathon</h3>
+        <p>Dept. of Computer Engineering & IT, Shree L. R. Tiwari College of Engineering (SLRTCE), Mira Road. Technically sponsored by IEEE Maharashtra Section. - 10-11 April 2026</p>
+      </div>
+      <div class="ach-card">
+        <span class="ach-year">2026</span>
+        <h3>1st Runner-Up - Technical Poster PPT</h3>
+        <p>JASHN-E-THEEM, THEEM College of Engineering. - 2 February 2026</p>
+      </div>
+      <div class="ach-card">
+        <span class="ach-year">2026</span>
+        <h3>1st Runner-Up - Reverse Engineering</h3>
+        <p>JASHN-E-THEEM, THEEM College of Engineering. - 31 January 2026</p>
+      </div>
+      <div class="ach-card">
+        <span class="ach-year">2025</span>
+        <h3>2nd Rank - Innovation 2.0 (Programming Paradigm)</h3>
+        <p>Interdepartmental Project Competition, Dept. of IT Engineering, THEEM College of Engineering. - 7-9 October 2025</p>
+      </div>
+      <div class="ach-card">
+        <span class="ach-year">2025</span>
+        <h3>3rd Rank - TechnoCross, TechQuest 2K25</h3>
+        <p>Dept. of IT Engineering, THEEM College of Engineering. - 15 September 2025</p>
+      </div>
+    </div>
+  </section>
+  <!-- achievements section ends -->
+  <!-- GitHub Projects Section -->
+  <section id="github" class="github-section">
+    <h2 class="github-title">
+      <i class="fab fa-github"></i>
+      <span class="first">My</span> <span class="second">GitHub</span>
+    </h2>
+
+
+    <div class="github-container">
+
+      <!-- LEFT COLUMN (Profile + Repos) -->
+      <div class="left-column">
+        <!-- Profile Card -->
+        <div id="profile" class="profile-card">
+          <!-- JS will inject profile info -->
+        </div>
+
+        <!-- Repositories -->
+        <div id="repos" class="repo-container">
+          <!-- JS will inject repo cards -->
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN (README) -->
+      <div class="readme-card" id="readme">
+        <!-- JS will inject README.md -->
+      </div>
+
+    </div>
+  </section>
+  <!-- github section end -->
+
+  <!-- connect section starts -->
+  <section class="connect-section" id="connect">
+    <h2 class="heading"><i class="fas fa-paper-plane"></i> Connect <span>With Me</span></h2>
+    <div class="connect-grid">
+      <a class="connect-card" href="https://github.com/Abhishek11-hub" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        <h3>GitHub</h3>
+        <p>Explore my projects &amp; contributions</p>
+        <span class="connect-arrow">View profile &rarr;</span>
+      </a>
+      <a class="connect-card" href="https://www.linkedin.com/in/abhishekyadav2611/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        <h3>LinkedIn</h3>
+        <p>Let's connect professionally</p>
+        <span class="connect-arrow">View profile &rarr;</span>
+      </a>
+      <a class="connect-card" href="https://mail.google.com/mail/?view=cm&fs=1&to=abhishekcoe2611@gmail.com&su=Hello%20Abhishek" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.2-.5L12 11l7.8-6H4.2ZM20 6.9l-7.4 5.7a1 1 0 0 1-1.2 0L4 6.9V18.5c0 .3.2.5.5.5h15c.3 0 .5-.2.5-.5V6.9Z"/></svg>
+        <h3>Email</h3>
+        <p>abhishekcoe2611@gmail.com</p>
+        <span class="connect-arrow">Say hello &rarr;</span>
+      </a>
+    </div>
+  </section>
+  <!-- connect section ends -->  <!-- nice card Section end -->
+
+
+
+
+
+  <!-- contact section starts -->
+  <section class="contact" id="contact">
+
+    <h2 class="heading"><i class="fas fa-headset"></i> Get in <span>Touch</span></h2>
+
+    <div class="container">
+      <div class="content">
+        <div class="image-box">
+          <!-- Include the Lottie library (only once per page) -->
+
+          <!-- Two stacked Lottie animations -->
+          <div class="lottie-wrapper">
+            <!-- Top Lottie -->
+            <lottie-player src="assets/images/roboupper.json" background="transparent" speed="1" loop autoplay>
+            </lottie-player>
+
+            <!-- Bottom Lottie -->
+            <lottie-player src="assets/images/robolower.json" background="transparent" speed="1" loop autoplay>
+            </lottie-player>
+          </div>
+        </div>
+        <!-- lottie-player library is already loaded once (deferred) in <head>; a
+             second copy was being downloaded here, doubling that request. -->
+
+        <form id="contact-form">
+
+          <div class="form-group">
+            <div class="field">
+              <input type="text" name="name" placeholder="Name" required>
+              <i class='fas fa-user'></i>
+            </div>
+            <div class="field">
+              <input type="text" name="email" placeholder="Email" required>
+              <i class='fas fa-envelope'></i>
+            </div>
+            <div class="field">
+              <input type="text" name="phone" placeholder="Phone">
+              <i class='fas fa-phone-alt hoverable'></i>
+            </div>
+            <div class="message">
+              <textarea placeholder="Message" name="message" required></textarea>
+              <i class="fas fa-comment-dots"></i>
+            </div>
+          </div>
+          <div class="button-area">
+            <button type="submit">
+              Submit <i class="fa fa-paper-plane"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- contact section ends -->
+
+
+  <!-- footer section starts -->
+  <section class="footer">
+
+    <div class="box-container">
+
+      <div class="box">
+        <h3>Abhishek's Portfolio</h3>
+        <p>Thank you for visiting my portfolio website. Connect with me over socials. <br /> <br /> Keep Rising 🚀.
+          Connect with me over live chat!</p>
+      </div>
+
+      <div class="box">
+        <h3>quick links</h3>
+        <a href="#home"><i class="fas fa-chevron-circle-right"></i> home</a>
+        <a href="#about"><i class="fas fa-chevron-circle-right"></i> about</a>
+        <a href="#skills"><i class="fas fa-chevron-circle-right"></i> skills</a>
+        <a href="#education"><i class="fas fa-chevron-circle-right"></i> education</a>
+        <a href="#work"><i class="fas fa-chevron-circle-right"></i> projects</a>
+        <a href="#achievements"><i class="fas fa-chevron-circle-right"></i> achievements</a>
+        <a href="#experience"><i class="fas fa-chevron-circle-right"></i> experience</a>
+      </div>
+
+      <div class="box">
+        <h3>Reach Me Out On</h3>
+        <p> <i class="fas fa-envelope"></i><a href="https://mail.google.com/mail/?view=cm&fs=1&to=abhishekcoe2611@gmail.com&su=Hello%20Abhishek" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">abhishekcoe2611@gmail.com</a></p>
+        <p> <i class="fas fa-map-marked-alt"></i>Mumbai, Maharashtra - 400103</p>
+        <div class="share">
+          <a href="https://github.com/Abhishek11-hub" class="fab fa-github hoverable" aria-label="GitHub" target="_blank"></a>
+          <a href="https://www.linkedin.com/in/abhishekyadav2611/" class="fab fa-linkedin hoverable" aria-label="LinkedIn" target="_blank"></a>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abhishekcoe2611@gmail.com&su=Hello%20Abhishek" target="_blank" rel="noopener" class="fas fa-envelope hoverable" aria-label="Mail"></a>
+        </div>
+      </div>
+    </div>      </div>
+    </div>
+
+    <h1 class="credit">Designed with <i class="fa fa-heart pulse"></i> by <a
+        href="https://www.linkedin.com/in/abhishekyadav2611/"> Abhishek Yadav</a></h1>
+
+  </section>
+  <!-- footer section ends -->
+
+
+  <!-- scroll top btn -->
+  <a href="#home" aria-label="ScrollTop" class="fas fa-angle-up" id="scroll-top"></a>
+  <!-- scroll back to top -->
+
+
+  <!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
+  <!-- jquery cdn -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
+    integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- typed.js cdn -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js"
+    integrity="sha512-1KbKusm/hAtkX5FScVR5G36wodIMnVd/aP04af06iyQTkD17szAMGNmxfNH+tEuFp3Og/P5G32L1qEC47CZbUQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- particle.js links -->
+  <script src="./js/particles.min.js"></script>
+  <script src="./js/app.js"></script>
+
+  <!-- vanilla tilt.js links -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"
+    integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- scroll reveal anim -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+
+  <!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
+
+  <script src="./js/script.js"></script>
+  <!--github-->
+  <script src="https://cdn.jsdelivr.net/npm/showdown/dist/showdown.min.js"></script>
+
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const darkToggle = document.getElementById("darkmode-toggle");
+
+      // Apply dark mode
+      function setDarkMode(enabled) {
+        if (enabled) {
+          document.body.classList.add("dark-mode");
+          localStorage.setItem("dark-mode", "enabled");
+          if (darkToggle) darkToggle.checked = true;
+
+          // ✅ white particles in dark mode
+          updateParticlesColor("#ffffff");
+
+        } else {
+          document.body.classList.remove("dark-mode");
+          localStorage.setItem("dark-mode", "disabled");
+          if (darkToggle) darkToggle.checked = false;
+
+          // ✅ black particles in light mode
+          updateParticlesColor("#000000");
+        }
+      }
+
+      // Load saved preference on page load
+      setDarkMode(localStorage.getItem("dark-mode") === "enabled");
+
+      // Watch for toggle changes
+      if (darkToggle) {
+        darkToggle.addEventListener("change", () => {
+          setDarkMode(darkToggle.checked);
+        });
+      }
+    });
+  </script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const video = document.querySelector(".bg-video");
+
+      if (video) {
+        video.playbackRate = 0.6;
+      }
+    });
+  </script>
+
+<!-- GSAP + ScrollTrigger -->
+<script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+<script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <!-- === Custom Cursor === -->
+  <div class="cursor">
+    <div class="cursor__ball cursor__ball--big">
+      <svg height="30" width="30">
+        <circle cx="15" cy="15" r="12" stroke-width="0"></circle>
+      </svg>
+    </div>
+
+    <div class="cursor__ball cursor__ball--small">
+      <svg height="10" width="10">
+        <circle cx="5" cy="5" r="4" stroke-width="0"></circle>
+      </svg>
+    </div>
+  </div>
+
+  <!-- === GSAP and Cursor Script === -->
+  <!--
+Custom cursor animation originally by Clement Girault
+Modernized and made adaptive by Abhishek (2025)
+Original CodePen: https://codepen.io/clementGir/pen/RQqvQx
+Licensed under the MIT License
+-->
+  <!-- GSAP is already loaded above (GSAP + ScrollTrigger block); loading it a
+       second time here just wasted a duplicate network request/parse. -->
+  <script>
+    const bigBall = document.querySelector('.cursor__ball--big');
+    const smallBall = document.querySelector('.cursor__ball--small');
+    const hoverables = document.querySelectorAll('.hoverable');
+
+    document.body.addEventListener('mousemove', (e) => {
+      gsap.to(bigBall, { x: e.clientX + window.scrollX, y: e.clientY + window.scrollY, duration: 0.30, ease: "power2.out" });
+      gsap.to(smallBall, { x: e.clientX + window.scrollX, y: e.clientY + window.scrollY, duration: 0.08 });
+    });
+
+    hoverables.forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        gsap.to(bigBall, { scale: 3.2, duration: 0.28, ease: "power2.out" });
+        gsap.to(bigBall, { opacity: 0.45, duration: 0.28 });
+      });
+      el.addEventListener('mouseleave', () => {
+        gsap.to(bigBall, { scale: 1, opacity: 0.9, duration: 0.28, ease: "power2.out" });
+      });
+    });
+  </script>
+  <script>
+    // Force cursor on top after all DOM loaded
+    window.addEventListener("load", () => {
+      document.querySelector(".cursor").style.zIndex = "999999";
+    });
+  </script>
+  <script>
+    // Ensure music stays paused on page load
+    let autoScrollFrame = null;
+
+    function updateMusicButtonState(btn, isPlaying) {
+      if (!btn) return;
+
+      btn.classList.toggle("active", isPlaying);
+
+      const icon = btn.querySelector("i");
+      if (icon) {
+        icon.classList.toggle("fa-play", !isPlaying);
+        icon.classList.toggle("fa-pause", isPlaying);
+      }
+    }
+
+    function stopAutoScroll() {
+      if (autoScrollFrame) {
+        cancelAnimationFrame(autoScrollFrame);
+        autoScrollFrame = null;
+      }
+      // Restore whatever smooth-scroll behavior/library was active before autoscroll
+      document.documentElement.style.scrollBehavior = '';
+      if (window.lenisInstance) window.lenisInstance.start();
+    }
+
+    function stopMusicAndAutoScroll() {
+      const music = document.getElementById("bgMusic");
+      const btn = document.querySelector('.music-btn');
+
+      stopAutoScroll();
+
+      if (music) {
+        music.pause();
+        music.volume = 1;
+      }
+
+      updateMusicButtonState(btn, false);
+    }
+
+    // Pixels per second - using a time-based (requestAnimationFrame) loop
+    // instead of a fixed setInterval keeps the speed identical in every
+    // section regardless of frame-rate dips (e.g. while the Projects/GitHub
+    // sections are still rendering their dynamic content).
+    const AUTO_SCROLL_SPEED = 90;
+
+    function startAutoScroll() {
+      if (!document.getElementById("home")) return;
+
+      stopAutoScroll();
+
+      // The CSS "scroll-behavior: smooth" rule and Lenis's own smooth-scroll
+      // engine were both fighting our manual scrollBy() calls, which is why
+      // the speed felt inconsistent between sections. Disable both while
+      // autoscroll drives the page, then restore them in stopAutoScroll().
+      document.documentElement.style.scrollBehavior = 'auto';
+      if (window.lenisInstance) window.lenisInstance.stop();
+
+      let lastTime = null;
+
+      function step(timestamp) {
+        if (lastTime === null) lastTime = timestamp;
+        const deltaSeconds = (timestamp - lastTime) / 1000;
+        lastTime = timestamp;
+
+        const maxScrollY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight - 1);
+
+        if (window.scrollY >= maxScrollY) {
+          stopMusicAndAutoScroll();
+          return;
+        }
+
+        window.scrollBy(0, AUTO_SCROLL_SPEED * deltaSeconds);
+        autoScrollFrame = requestAnimationFrame(step);
+      }
+
+      autoScrollFrame = requestAnimationFrame(step);
+    }
+
+    // While music/autoscroll is running, pausing for a moment when the user
+    // scrolls back up to the very top gives them a chance to look around
+    // before it continues. This should only fire when scrolling UP to the
+    // top, not when scrolling down.
+    let lastScrollY = window.scrollY;
+    let topPauseTriggered = false;
+    let topPauseTimeout = null;
+
+    window.addEventListener('scroll', () => {
+      const currentY = window.scrollY;
+      const scrolledUp = currentY < lastScrollY;
+      lastScrollY = currentY;
+
+      if (currentY > 4) {
+        // Left the top area - allow the pause to trigger again next time.
+        topPauseTriggered = false;
+        return;
+      }
+
+      const music = document.getElementById("bgMusic");
+      if (music && !music.paused && scrolledUp && !topPauseTriggered) {
+        topPauseTriggered = true;
+        stopAutoScroll();
+        clearTimeout(topPauseTimeout);
+        topPauseTimeout = setTimeout(() => {
+          if (music && !music.paused) startAutoScroll();
+        }, 3000);
+      }
+    }, { passive: true });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const music = document.getElementById("bgMusic");
+      const btn = document.querySelector('.music-btn');
+
+      music.pause();
+      music.volume = 1;
+
+      updateMusicButtonState(btn, false);
+    });
+
+    function toggleMusic(btn) {
+      const music = document.getElementById("bgMusic");
+
+      if (!music) {
+        console.error("Music element not found!");
+        return;
+      }
+
+      if (music.paused || music.ended) {
+        music.volume = 1;
+
+        // Use promise-based play() with error handling
+        const playPromise = music.play();
+
+        if (playPromise !== undefined) {
+          playPromise.then(() => {
+            console.log("Music started playing successfully");
+            updateMusicButtonState(btn, true);
+            startAutoScroll();
+          }).catch(error => {
+            console.error("Error playing music:", error);
+            alert("Unable to play music. Please check:\n1. Audio file exists\n2. Browser allows autoplay\n3. File format is supported");
+          });
+        }
+      } else {
+        stopMusicAndAutoScroll();
+        console.log("Music paused");
+      }
+    }
+
+    document.addEventListener('click', (event) => {
+      const target = event.target;
+      if (!target.closest('button, .btn') || target.closest('.music-btn')) {
+        return;
+      }
+
+      stopMusicAndAutoScroll();
+    }, true);
+  </script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      // Detect mobile or tablet screen
+      if (window.innerWidth <= 1024) {
+        // Hide any custom cursor element
+        const customCursor = document.querySelector('.custom-cursor, .cursor, .cursor-dot, .mouse-pointer');
+        if (customCursor) {
+          customCursor.style.display = 'none';
+        }
+
+        // Optionally disable any mousemove event listeners
+        window.addEventListener('mousemove', (e) => {
+          e.stopImmediatePropagation();
+        }, true);
+      }
+    });
+  </script>
+  <script>
+    window.addEventListener("load", () => {
+      const loader = document.querySelector(".loader");
+      const rocket = document.getElementById("rocket");
+
+      // Wait until Lottie is ready
+      rocket.addEventListener("loaded", () => {
+        // Play only from 3s to 6s segment continuously
+        // Assuming 60fps: 3s = frame 180, 6s = frame 360
+        rocket.playSegments([180, 400], true);
+      });
+
+      // Add fly-away animation after 2 seconds (simulate rocket launch)
+      setTimeout(() => {
+        rocket.style.transition = "transform 1s ease-out, opacity 1s ease-out";
+        rocket.style.transform = "translateY(-300px) scale(0.8)";
+        rocket.style.opacity = "0";
+
+        // Fade out loader background smoothly
+        loader.style.transition = "opacity 1s ease, visibility 1s ease";
+        loader.style.opacity = "0";
+
+        setTimeout(() => {
+          loader.style.visibility = "hidden";
+        }, 1000); // match transition duration
+      }, 2000); // time before rocket launches
+    });
+  </script>
+  <script>
+    let currentSlide = 0;
+    const track = document.getElementById('carouselTrack');
+    const totalSlides = 5;
+
+    function updateCarousel() {
+      track.style.transform = `translateX(-${currentSlide * 100}%)`;
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % totalSlides;
+      updateCarousel();
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+      updateCarousel();
+    }
+
+    // Auto-slide carousel every 5 seconds
+    setInterval(nextSlide, 5000);
+  </script>
+  <!-- Scroll Progress Bar Script -->
+  <script>
+    window.addEventListener('scroll', () => {
+      const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      document.getElementById('progressBar').style.width = scrolled + '%';
+    });
+  </script>
+  <script>
+    // ========== Lenis Smooth Scroll ==========
+    if (typeof Lenis !== 'undefined') {
+      const lenis = new Lenis({
+        duration: 1.5,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        direction: 'vertical',
+        gestureDirection: 'vertical',
+        smooth: true,
+        mouseMultiplier: 1,
+        smoothTouch: false,
+        touchMultiplier: 2,
+        infinite: false,
+      });
+
+      // Expose globally so the auto-scroll logic can pause/resume Lenis
+      // instead of fighting it (this was the source of the inconsistent
+      // auto-scroll speed between sections).
+      window.lenisInstance = lenis;
+
+      // Animation loop
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+
+      requestAnimationFrame(raf);
+    } else {
+  console.warn('Lenis library not loaded');
+    }
+  </script>
+
+<!-- Chatbot Start -->
+<div id="chatbot" class="chatbot-hidden">
+  <div class="chatbot-toggle" onclick="toggleChatbot()">
+    <div class="chatbot-icon">
+      <i class="fas fa-comments"></i>
+    </div>
+    <span>Chat</span>
+  </div>
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <span>Portfolio Assistant</span>
+      <button class="chatbot-close" onclick="closeChatbot()" title="Close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="chatbot-messages" id="chatbotMessages">
+      <div class="bot-message welcome">
+        <p>Hello! I'm your portfolio assistant. Ask me anything about my projects, skills, or experience.</p>
+      </div>
+      <div class="quick-questions" id="quickQuestions">
+        <button class="quick-btn" onclick="sendQuickQuestion('hello')">Hello</button>
+        <button class="quick-btn" onclick="sendQuickQuestion('name')">Your Name</button>
+        <button class="quick-btn" onclick="sendQuickQuestion('skills')">Your Skills</button>
+        <button class="quick-btn" onclick="sendQuickQuestion('projects')">Your Projects</button>
+        <button class="quick-btn" onclick="sendQuickQuestion('achievements')">Your Achievements</button>
+      </div>
+    </div>
+    <div class="chatbot-input-wrapper">
+      <input type="text" class="chatbot-input" id="chatbotInput" placeholder="Type a message..." onkeypress="if(event.key=== 'Enter') sendMessage()">
+      <button class="chatbot-send" onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+</div>
+
+<!-- Chatbot Toggle Button for Dark Mode -->
+<button id="chatbot-fab" class="chatbot-fab" onclick="toggleChatbot()" aria-label="Open chatbot">
+  <i class="fas fa-comments"></i>
+</button>
+
+<script>
+function toggleChatbot() {
+  const chatbot = document.getElementById('chatbot');
+  const fab = document.getElementById('chatbot-fab');
+  const window = document.getElementById('chatbotWindow');
+  chatbot.classList.toggle('chatbot-hidden');
+  fab.classList.toggle('chatbot-open');
+  window.classList.toggle('open');
+  if (!chatbot.classList.contains('chatbot-hidden')) {
+    document.getElementById('chatbotInput').focus();
+  }
+}
+
+function closeChatbot() {
+  const chatbot = document.getElementById('chatbot');
+  const fab = document.getElementById('chatbot-fab');
+  const window = document.getElementById('chatbotWindow');
+  chatbot.classList.add('chatbot-hidden');
+  fab.classList.remove('chatbot-open');
+  window.classList.remove('open');
+}
+
+function sendMessage() {
+  const input = document.getElementById('chatbotInput');
+  const message = input.value.trim();
+  if (!message) return;
+  
+  const messagesDiv = document.getElementById('chatbotMessages');
+  
+  // Add user message
+  const userMsg = document.createElement('div');
+  userMsg.className = 'user-message';
+  userMsg.innerHTML = `<p>${message}</p>`;
+  messagesDiv.appendChild(userMsg);
+  
+  // Clear input
+  input.value = '';
+  
+  // Auto-scroll to bottom
+  messagesDiv.scrollTop = messagesDiv.scrollHeight;
+  
+  // Get bot response
+  setTimeout(() => {
+    const response = getBotResponse(message);
+    const botMsg = document.createElement('div');
+    botMsg.className = 'bot-message';
+    botMsg.innerHTML = `<p>${response}</p>`;
+    messagesDiv.appendChild(botMsg);
+    
+    // Auto-scroll to bottom
+    messagesDiv.scrollTop = messagesDiv.scrollHeight;
+  }, 500);
+}
+
+function sendQuickQuestion(question) {
+  const input = document.getElementById('chatbotInput');
+  input.value = question;
+  
+  // Trigger sendMessage logic
+  const messagesDiv = document.getElementById('chatbotMessages');
+  
+  // Add user message
+  const userMsg = document.createElement('div');
+  userMsg.className = 'user-message';
+  userMsg.innerHTML = `<p>${question}</p>`;
+  messagesDiv.appendChild(userMsg);
+  
+  // Clear input after a short delay
+  setTimeout(() => {
+    input.value = '';
+  }, 100);
+  
+  // Auto-scroll to bottom
+  messagesDiv.scrollTop = messagesDiv.scrollHeight;
+  
+  // Get bot response after typing
+  setTimeout(() => {
+    const response = getBotResponse(question);
+    const botMsg = document.createElement('div');
+    botMsg.className = 'bot-message';
+    botMsg.innerHTML = `<p>${response}</p>`;
+    messagesDiv.appendChild(botMsg);
+    
+    // Auto-scroll to bottom
+    messagesDiv.scrollTop = messagesDiv.scrollHeight;
+  }, 500);
+}
+
+function getBotResponse(message) {
+  const lowerMsg = message.toLowerCase();
+  
+  if (lowerMsg.includes('hello') || lowerMsg.includes('hi') || lowerMsg.includes('hey')) {
+    return 'Hello! I\'m your portfolio assistant. I can help you explore my projects, skills, experience, and achievements. Feel free to ask me anything!';
+  }
+  
+  if (lowerMsg.includes('name') || lowerMsg.includes('who are you')) {
+    return 'My name is Abhishek. I\'m a Full Stack Developer & IT student based in Mumbai, India. I specialize in building responsive websites and web applications using modern technologies.';
+  }
+  
+  if (lowerMsg.includes('skill') || lowerMsg.includes('technology')) {
+    return 'I work with HTML5, CSS3, JavaScript, React, Node.js, and various databases. I also have knowledge of AI/ML concepts and tools like Tailwind CSS. I\'m constantly learning new technologies to improve my skills.';
+  }
+  
+  if (lowerMsg.includes('project') || lowerMsg.includes('work')) {
+    return 'I have several projects including a personal portfolio website, task management application, and AI-powered web applications. I enjoy building full-stack solutions from scratch. Would you like details about a specific project?';
+  }
+  
+  if (lowerMsg.includes('experience') || lowerMsg.includes('internship')) {
+    return 'I have experience with various projects and interdepartmental competitions during my IT course. I\'m currently focusing on full-stack development, building responsive websites, and learning about AI integration. I\'ve participated in hackathons and technical competitions.';
+  }
+  
+  if (lowerMsg.includes('achievement') || lowerMsg.includes('rank')) {
+    return 'I have several achievements including hackathon participations and competition rankings. I\'ve secured 1st and 3rd ranks in interdepartmental project competitions and technical poster presentations. I\'m passionate about innovation and problem-solving.';
+  }
+  
+  if (lowerMsg.includes('contact') || lowerMsg.includes('email') || lowerMsg.includes('reach')) {
+    return 'You can reach me at abhishekcoe2611@gmail.com. I\'m also active on GitHub (github.com/abhishekcoe) and LinkedIn. I\'m always open to discussing new projects or opportunities!';
+  }
+  
+  if (lowerMsg.includes('thank') || lowerMsg.includes('thanks')) {
+    return 'You\'re very welcome! I\'m here to help you learn more about my portfolio. Feel free to ask me anything else about my projects, skills, or experience.';
+  }
+  
+  return 'I\'m still learning! You can ask me about my skills, projects, experience, achievements, or how to contact me. I\'ll do my best to help you explore my portfolio.';
+}
+
+// Initialize first message on load
+document.addEventListener('DOMContentLoaded', () => {
+  const input = document.getElementById('chatbotInput');
+  if (input) {
+    input.focus();
+  }
+});
+</script>
+
+<style>
+/* Chatbot Variables */
+:root {
+  --chatbot-bg: #1e1e1e;
+  --chatbot-bg-dark: #121212;
+  --chatbot-card: #252526;
+  --chatbot-border: #3a3a3c;
+  --chatbot-text: #c5c5c5;
+  --chatbot-user-bg: #2d2d35;
+  --chatbot-user-text: #fff;
+  --chatbot-bot-icon: #e6e6e6;
+  --chatbot-user-icon: #fff;
+  --chatbot-primary: #2563eb;
+  --chatbot-primary-dark: #3b82f6;
+  --chatbot-scroll: #3a3a3c;
+}
+
+/* Dark mode adjustments */
+body.dark-mode .chatbot-fab {
+  background: #3f3f46;
+  color: #d4d4d8;
+}
+
+body.dark-mode .chatbot-fab:hover {
+  background: #52525b;
+}
+
+/* Floating Action Button */
+.chatbot-fab {
+  position: fixed;
+  bottom: 2rem;
+  left: 2rem;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #fff;
+  border: none;
+  box-shadow: 0 4px 20px rgba(0,0,0,.3);
+  cursor: pointer;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .3s ease;
+  flex-shrink: 0;
+}
+
+body.dark-mode .chatbot-fab {
+  bottom: 2.5rem;
+  left: 2.5rem;
+}
+
+.chatbot-fab:hover {
+  transform: scale(1.1);
+  background: #f8fafc;
+}
+
+.chatbot-fab i {
+  font-size: 2rem;
+  color: #2563eb;
+  transition: color .3s ease;
+}
+
+body.dark-mode .chatbot-fab i {
+  color: #93c5fd;
+}
+
+/* Chatbot Window */
+.chatbot-hidden {
+  display: none !important;
+}
+
+.chatbot-window {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 360px;
+  max-height: 500px;
+  background: var(--chatbot-bg);
+  border-left: 4px solid var(--chatbot-primary);
+  border-radius: 16px 0 0 16px;
+  box-shadow: 0 -4px 20px rgba(0,0,0,.4);
+  z-index: 1100;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transform: translateX(100%);
+  transition: transform .3s ease;
+}
+
+.chatbot-window.open {
+  transform: translateX(0);
+}
+
+.chatbot-header {
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid var(--chatbot-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--chatbot-card);
+}
+
+.chatbot-header span {
+  color: var(--chatbot-text);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.chatbot-close {
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: transparent;
+  color: var(--chatbot-text);
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color .3s;
+}
+
+.chatbot-close:hover {
+  color: var(--chatbot-primary);
+}
+
+.chatbot-messages {
+  flex: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.chatbot-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chatbot-messages::-webkit-scrollbar-track {
+  background: var(--chatbot-scroll);
+}
+
+.chatbot-messages::-webkit-scrollbar-thumb {
+  background: #52525b;
+  border-radius: 3px;
+}
+
+.message {
+  max-width: 85%;
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  position: relative;
+}
+
+.message::after {
+  content: '';
+  position: absolute;
+  right: -8px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-width: 8px 8px 8px 0;
+  border-style: solid;
+  border-color: transparent;
+}
+
+.user-message {
+  background: var(--chatbot-user-bg);
+  color: var(--chatbot-user-text);
+  margin-left: auto;
+  border-radius: 12px 12px 4px 12px;
+}
+
+.user-message::after {
+  left: -8px;
+  border-color: transparent transparent transparent #2d2d35;
+}
+
+.bot-message {
+  background: var(--chatbot-card);
+  color: var(--chatbot-text);
+  border-radius: 12px 12px 12px 4px;
+}
+
+.bot-message.welcome {
+  background: var(--chatbot-card);
+  color: #6b7280;
+  text-align: center;
+  padding: 2rem;
+  font-style: italic;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.bot-message p {
+  margin: 0;
+}
+
+/* Quick Questions Buttons */
+.quick-questions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.quick-btn {
+  background: var(--chatbot-bg);
+  border: 1px solid var(--chatbot-border);
+  color: var(--chatbot-text);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all .2s ease;
+  white-space: nowrap;
+}
+
+.quick-btn:hover {
+  background: var(--chatbot-primary);
+  border-color: var(--chatbot-primary);
+  color: white;
+}
+
+.quick-btn:focus {
+  outline: 2px solid var(--chatbot-primary);
+  outline-offset: 2px;
+}
+
+/* Input wrapper stays the same */
+.chatbot-input-wrapper {
+  padding: 0.8rem 1.2rem;
+  border-top: 1px solid var(--chatbot-border);
+  background: var(--chatbot-card);
+  display: flex;
+  gap: 0.5rem;
+}
+
+.chatbot-input {
+  flex: 1;
+  background: var(--chatbot-bg);
+  border: 1px solid var(--chatbot-border);
+  color: var(--chatbot-text);
+  padding: 0.5rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  outline: none;
+  width: 100%;
+}
+
+.chatbot-input::placeholder {
+  color: #6b7280;
+}
+
+.chatbot-input:focus {
+  border-color: var(--chatbot-primary);
+}
+
+.chatbot-send {
+  background: var(--chatbot-primary);
+  border: none;
+  color: white;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background .3s;
+}
+
+.chatbot-send:hover {
+  background: var(--chatbot-primary-dark);
+}
+
+.chatbot-send:active {
+  transform: scale(0.95);
+}
+</style>

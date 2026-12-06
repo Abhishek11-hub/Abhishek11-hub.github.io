@@ -1,0 +1,32 @@
+[
+  {
+    "name": "IntelliExam",
+    "desc": "AI-Powered Smart Exam Preparation, Exam Proctoring & Study Assistant.",
+    "image": "intelliexam",
+    "category": "Web AI",
+    "links": {
+      "view": "#",
+      "code": "https://github.com/Abhishek11-hub"
+    }
+  },
+  {
+    "name": "MediSync+",
+    "desc": "Secure patient-controlled healthcare records and doctor access management platform.",
+    "image": "medisync",
+    "category": "Web",
+    "links": {
+      "view": "#",
+      "code": "https://github.com/Abhishek11-hub"
+    }
+  },
+  {
+    "name": "KaamSetu",
+    "desc": "A platform connecting skilled local workers with customers looking for services.",
+    "image": "kaamsetu",
+    "category": "Web",
+    "links": {
+      "view": "#",
+      "code": "https://github.com/Abhishek11-hub"
+    }
+  }
+]
