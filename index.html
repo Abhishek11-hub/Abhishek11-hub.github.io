@@ -40,14 +40,13 @@
 
   <script defer src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.3.11/bundled/lenis.min.js"></script>
   <script type="module" crossorigin src="./assets/main.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main.css">
+  <link rel="stylesheet" crossorigin href="./assets/main.css?v=4">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 <style id="clean-white-theme">
   :root{--accent:#2563eb;--accent2:#7c3aed;}
   body{background:#ffffff !important;color:#0f172a !important;}
   body.dark-mode{background:#0b1020 !important;color:#e5e7eb !important;}
   .about{background:#ffffff !important;}
-  .about .about-bg-anim{display:none !important;}
   #about:after,#about:before{display:none !important;}
   .about .row .image img.tilt{-webkit-filter:grayscale(0%) !important;filter:grayscale(0%) !important;}
   .about .row .content{color:#334155 !important;}
@@ -114,6 +113,7 @@
   body.dark-mode .about .row .content h3{color:#ffffff !important;text-shadow:none !important;}
   body.dark-mode .about .row .content .tag{color:#60a5fa !important;}
   body.dark-mode .about .row .content p{color:#d1d5db !important;}
+
   body.dark-mode .about .row .content .box-container .box{background:#1e1e1e !important;border:1px solid #333 !important;}
   body.dark-mode .about .row .content .box-container .box p{color:#d1d5db !important;}
   body.dark-mode .about .row .content .box-container .box p span{color:#ffffff !important;}
@@ -184,7 +184,7 @@
   <!-- navbar starts -->
   <header>
     <a href="/" class="logo">
-      <img src="./assets/profile.png" alt="Logo" style="height: 54px; width:54px; border-radius:50%; object-fit:cover; vertical-align: middle;">
+      <img src="./assets/profile.png" alt="Logo" style="height: 74px; width:74px; border-radius:50%; object-fit:cover; vertical-align: middle;">
       Abhishek
     </a>
 
@@ -223,16 +223,7 @@
           </div>
         </div>
       </label>
-      <!-- 🎵 Music Toggle Button -->
-      <!-- 🎵 Music Button (Spotify Style) -->
-      <div class="music-btn" onclick="toggleMusic(this)">
-        <i class="fas fa-play"></i>
-        <span class="music-tooltip">Auto Scroll &amp; Music</span>
-      </div>
     </div>
-    <!-- preload="none": this 695KB mp3 should only be fetched once the user
-         actually presses play, not on initial page load -->
-    <audio id="bgMusic" src="./assets/images/virus.mp3" loop preload="none"></audio>
   </header>
   <!-- navbar ends -->
 
@@ -263,99 +254,13 @@
   <!-- hero section ends -->
   <!-- about section starts -->
   <style>
-    .about .about-bg-anim {
-      position: absolute;
-      inset: 0;
-      z-index: 0;
-      overflow: hidden;
-      background: #2f0024;
-      pointer-events: none;
-    }
-
-    .about .about-bg-anim::before,
-    .about .about-bg-anim::after {
-      content: '';
-      position: absolute;
-      top: -30%;
-      width: 55%;
-      height: 160%;
-      background: radial-gradient(circle at center, rgba(150, 0, 120, .5), rgba(47, 0, 36, 0) 70%);
-      filter: blur(45px);
-      will-change: transform;
-      transform: translateX(0) translateZ(0);
-      animation: aboutGlowMove 14s ease-in-out infinite;
-    }
-
-    .about .about-bg-anim::before {
-      left: -20%;
-    }
-
-    .about .about-bg-anim::after {
-      left: -20%;
-      animation-delay: -7s;
-      background: radial-gradient(circle at center, rgba(80, 0, 90, .45), rgba(47, 0, 36, 0) 70%);
-    }
-
-    @keyframes aboutGlowMove {
-      0% {
-        transform: translateX(0) translateZ(0);
-      }
-
-      50% {
-        transform: translateX(220%) translateZ(0);
-      }
-
-      100% {
-        transform: translateX(0) translateZ(0);
-      }
-    }
-
     .about .heading,
     .about .row {
       position: relative;
       z-index: 1;
     }
-
-    @media (prefers-reduced-motion: reduce) {
-      .about .about-bg-anim::before,
-      .about .about-bg-anim::after {
-        animation: none;
-      }
-    }
-
-    /* Music button hover tooltip */
-    .music-btn {
-      position: relative;
-    }
-
-    .music-btn .music-tooltip {
-      position: absolute;
-      top: 130%;
-      right: 0;
-      transform: translateY(-4px);
-      background: rgba(0, 0, 0, 0.75);
-      color: #fff;
-      padding: 6px 10px;
-      border-radius: 6px;
-      font-size: 12px;
-      white-space: nowrap;
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-      transition: opacity .2s ease, transform .2s ease;
-      z-index: 10;
-    }
-
-    .music-btn:hover .music-tooltip,
-    .music-btn:focus-visible .music-tooltip {
-      opacity: 1;
-      visibility: visible;
-      transform: translateY(0);
-    }
   </style>
   <section class="about" id="about">
-    <!-- Lightweight CSS background: dark base + GPU-composited moving glow (no JS, no image assets) -->
-    <div class="about-bg-anim"></div>
 
     <h2 class="heading"><i class="fas fa-user-alt"></i> About <span>Me</span></h2>
 
@@ -951,7 +856,7 @@
       <a class="connect-card" href="https://mail.google.com/mail/?view=cm&fs=1&to=abhishekcoe2611@gmail.com&su=Hello%20Abhishek" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.2-.5L12 11l7.8-6H4.2ZM20 6.9l-7.4 5.7a1 1 0 0 1-1.2 0L4 6.9V18.5c0 .3.2.5.5.5h15c.3 0 .5-.2.5-.5V6.9Z"/></svg>
         <h3>Email</h3>
-        <p>abhishekcoe2611@gmail.com</p>
+        <p style="text-transform:none;">abhishekcoe2611@gmail.com</p>
         <span class="connect-arrow">Say hello &rarr;</span>
       </a>
     </div>
@@ -1041,7 +946,7 @@
 
       <div class="box">
         <h3>Reach Me Out On</h3>
-        <p> <i class="fas fa-envelope"></i><a href="https://mail.google.com/mail/?view=cm&fs=1&to=abhishekcoe2611@gmail.com&su=Hello%20Abhishek" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">abhishekcoe2611@gmail.com</a></p>
+        <p> <i class="fas fa-envelope"></i><a href="https://mail.google.com/mail/?view=cm&fs=1&to=abhishekcoe2611@gmail.com&su=Hello%20Abhishek" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;text-transform:none;">abhishekcoe2611@gmail.com</a></p>
         <p> <i class="fas fa-map-marked-alt"></i>Mumbai, Maharashtra - 400103</p>
         <div class="share">
           <a href="https://github.com/Abhishek11-hub" class="fab fa-github hoverable" aria-label="GitHub" target="_blank"></a>
@@ -1192,164 +1097,6 @@ Licensed under the MIT License
     window.addEventListener("load", () => {
       document.querySelector(".cursor").style.zIndex = "999999";
     });
-  </script>
-  <script>
-    // Ensure music stays paused on page load
-    let autoScrollFrame = null;
-
-    function updateMusicButtonState(btn, isPlaying) {
-      if (!btn) return;
-
-      btn.classList.toggle("active", isPlaying);
-
-      const icon = btn.querySelector("i");
-      if (icon) {
-        icon.classList.toggle("fa-play", !isPlaying);
-        icon.classList.toggle("fa-pause", isPlaying);
-      }
-    }
-
-    function stopAutoScroll() {
-      if (autoScrollFrame) {
-        cancelAnimationFrame(autoScrollFrame);
-        autoScrollFrame = null;
-      }
-      // Restore whatever smooth-scroll behavior/library was active before autoscroll
-      document.documentElement.style.scrollBehavior = '';
-      if (window.lenisInstance) window.lenisInstance.start();
-    }
-
-    function stopMusicAndAutoScroll() {
-      const music = document.getElementById("bgMusic");
-      const btn = document.querySelector('.music-btn');
-
-      stopAutoScroll();
-
-      if (music) {
-        music.pause();
-        music.volume = 1;
-      }
-
-      updateMusicButtonState(btn, false);
-    }
-
-    // Pixels per second - using a time-based (requestAnimationFrame) loop
-    // instead of a fixed setInterval keeps the speed identical in every
-    // section regardless of frame-rate dips (e.g. while the Projects/GitHub
-    // sections are still rendering their dynamic content).
-    const AUTO_SCROLL_SPEED = 90;
-
-    function startAutoScroll() {
-      if (!document.getElementById("home")) return;
-
-      stopAutoScroll();
-
-      // The CSS "scroll-behavior: smooth" rule and Lenis's own smooth-scroll
-      // engine were both fighting our manual scrollBy() calls, which is why
-      // the speed felt inconsistent between sections. Disable both while
-      // autoscroll drives the page, then restore them in stopAutoScroll().
-      document.documentElement.style.scrollBehavior = 'auto';
-      if (window.lenisInstance) window.lenisInstance.stop();
-
-      let lastTime = null;
-
-      function step(timestamp) {
-        if (lastTime === null) lastTime = timestamp;
-        const deltaSeconds = (timestamp - lastTime) / 1000;
-        lastTime = timestamp;
-
-        const maxScrollY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight - 1);
-
-        if (window.scrollY >= maxScrollY) {
-          stopMusicAndAutoScroll();
-          return;
-        }
-
-        window.scrollBy(0, AUTO_SCROLL_SPEED * deltaSeconds);
-        autoScrollFrame = requestAnimationFrame(step);
-      }
-
-      autoScrollFrame = requestAnimationFrame(step);
-    }
-
-    // While music/autoscroll is running, pausing for a moment when the user
-    // scrolls back up to the very top gives them a chance to look around
-    // before it continues. This should only fire when scrolling UP to the
-    // top, not when scrolling down.
-    let lastScrollY = window.scrollY;
-    let topPauseTriggered = false;
-    let topPauseTimeout = null;
-
-    window.addEventListener('scroll', () => {
-      const currentY = window.scrollY;
-      const scrolledUp = currentY < lastScrollY;
-      lastScrollY = currentY;
-
-      if (currentY > 4) {
-        // Left the top area - allow the pause to trigger again next time.
-        topPauseTriggered = false;
-        return;
-      }
-
-      const music = document.getElementById("bgMusic");
-      if (music && !music.paused && scrolledUp && !topPauseTriggered) {
-        topPauseTriggered = true;
-        stopAutoScroll();
-        clearTimeout(topPauseTimeout);
-        topPauseTimeout = setTimeout(() => {
-          if (music && !music.paused) startAutoScroll();
-        }, 3000);
-      }
-    }, { passive: true });
-
-    window.addEventListener('DOMContentLoaded', () => {
-      const music = document.getElementById("bgMusic");
-      const btn = document.querySelector('.music-btn');
-
-      music.pause();
-      music.volume = 1;
-
-      updateMusicButtonState(btn, false);
-    });
-
-    function toggleMusic(btn) {
-      const music = document.getElementById("bgMusic");
-
-      if (!music) {
-        console.error("Music element not found!");
-        return;
-      }
-
-      if (music.paused || music.ended) {
-        music.volume = 1;
-
-        // Use promise-based play() with error handling
-        const playPromise = music.play();
-
-        if (playPromise !== undefined) {
-          playPromise.then(() => {
-            console.log("Music started playing successfully");
-            updateMusicButtonState(btn, true);
-            startAutoScroll();
-          }).catch(error => {
-            console.error("Error playing music:", error);
-            alert("Unable to play music. Please check:\n1. Audio file exists\n2. Browser allows autoplay\n3. File format is supported");
-          });
-        }
-      } else {
-        stopMusicAndAutoScroll();
-        console.log("Music paused");
-      }
-    }
-
-    document.addEventListener('click', (event) => {
-      const target = event.target;
-      if (!target.closest('button, .btn') || target.closest('.music-btn')) {
-        return;
-      }
-
-      stopMusicAndAutoScroll();
-    }, true);
   </script>
   <script>
     document.addEventListener("DOMContentLoaded", function () {
@@ -1761,6 +1508,7 @@ body.dark-mode .chatbot-fab i {
 
 .chatbot-messages {
   flex: 1;
+  min-height: 0;
   padding: 1.5rem;
   overflow-y: auto;
   display: flex;
@@ -1815,13 +1563,27 @@ body.dark-mode .chatbot-fab i {
 
 .bot-message {
   background: var(--chatbot-card);
-  color: var(--chatbot-text);
+  color: #f3f4f6;
   border-radius: 12px 12px 12px 4px;
+  box-shadow: 0 0 0 1px rgba(59,130,246,.35);
+}
+
+.user-message,
+.bot-message {
+  max-width: 85%;
+  padding: 0.8rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.5;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  flex-shrink: 0;
 }
 
 .bot-message.welcome {
   background: var(--chatbot-card);
-  color: #6b7280;
+  color: #d1d5db;
   text-align: center;
   padding: 2rem;
   font-style: italic;
