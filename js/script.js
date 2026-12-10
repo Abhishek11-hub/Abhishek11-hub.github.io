@@ -248,6 +248,16 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  function syncReadmeTheme(enabled) {
+    const light = document.getElementById('gh-md-light');
+    const dark = document.getElementById('gh-md-dark');
+    if (light) light.disabled = !!enabled;
+    if (dark) dark.disabled = !enabled;
+    const readme = document.getElementById('readme');
+    if (readme) readme.setAttribute('data-color-mode', enabled ? 'dark' : 'light');
+  }
+  const _origSetDarkMode = setDarkMode;
+  setDarkMode = function(enabled){ _origSetDarkMode(enabled); syncReadmeTheme(enabled); };
   setDarkMode(localStorage.getItem("dark-mode") === "enabled");
 
   if (toggleSwitch) {
@@ -296,6 +306,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       : `<p class="repo-empty">No public repositories yet — check back soon!</p>`;
   } catch (err) {
     profileContainer.innerHTML = `
+      <img src="https://github.com/Abhishek11-hub.png?size=200" alt="Abhishek Yadav" class="avatar" />
       <h2>Abhishek Yadav</h2>
       <p>Aspiring Full Stack Developer</p>
       <a href="https://github.com/Abhishek11-hub" target="_blank" class="btn">View GitHub Profile</a>
@@ -306,28 +317,85 @@ document.addEventListener("DOMContentLoaded", async () => {
   if (!readmeContainer) return;
 
   try {
-    const readmeRes = await fetch(`https://raw.githubusercontent.com/${username}/${username}/main/README.md`);
-    if (!readmeRes.ok) throw new Error("no readme");
-    const readmeText = await readmeRes.text();
+    const baseRaw = `https://raw.githubusercontent.com/${username}/${username}/main/`;
+    const baseBlob = `https://github.com/${username}/${username}/blob/main/`;
+    const CACHE_KEY = "gh-readme-html";
+    const CACHE_TTL = 2 * 60 * 1000;
 
-    if (typeof showdown !== "undefined") {
-      const converter = new showdown.Converter();
-      readmeContainer.innerHTML = `<div class="fade-in">${converter.makeHtml(readmeText)}</div>`;
-    } else {
-      readmeContainer.innerHTML = `<div class="fade-in"><pre>${readmeText}</pre></div>`;
-    }
-
-    setTimeout(() => {
-      readmeContainer.querySelectorAll("img").forEach(img => {
-        if (img.src.includes("github-contribution-grid-snake")) {
-          img.setAttribute("loading", "lazy");
-          img.style.width = "100%";
-          img.style.maxWidth = "700px";
-          img.style.display = "block";
-          img.style.margin = "20px auto";
+    const normalizeReadme = (html) => {
+      const wrap = document.createElement("div");
+      wrap.innerHTML = html;
+      wrap.querySelectorAll("a.anchor").forEach((a) => a.remove());
+      wrap.querySelectorAll("img").forEach((img) => {
+        const src = img.getAttribute("src");
+        if (src && !/^(https?:|data:|\/\/)/i.test(src)) img.setAttribute("src", baseRaw + src.replace(/^\.\/+/, ""));
+        img.loading = "lazy";
+        img.style.maxWidth = "100%";
+        img.removeAttribute("height");
+      });
+      wrap.querySelectorAll("a").forEach((a) => {
+        let href = a.getAttribute("href");
+        if (!href) return;
+        if (!/^(https?:|mailto:|#)/i.test(href)) {
+          href = baseBlob + href.replace(/^\.\/+/, "").replace(/^\//, "");
+          a.setAttribute("href", href);
+        }
+        if (/^https?:/i.test(href)) {
+          a.setAttribute("target", "_blank");
+          a.setAttribute("rel", "noopener noreferrer");
         }
       });
-    }, 500);
+      return wrap.innerHTML;
+    };
+
+    let renderedHtml = "";
+
+    try {
+      const cached = JSON.parse(sessionStorage.getItem(CACHE_KEY) || "null");
+      if (cached && cached.html && Date.now() - cached.at < CACHE_TTL) renderedHtml = cached.html;
+    } catch (e) { /* ignore cache errors */ }
+
+    if (!renderedHtml) {
+      try {
+        const ghRes = await fetch(`https://api.github.com/repos/${username}/${username}/readme`, {
+          headers: { Accept: "application/vnd.github.html+json" }
+        });
+        if (ghRes.ok) {
+          const rawHtml = await ghRes.text();
+          const doc = new DOMParser().parseFromString(rawHtml, "text/html");
+          const article = doc.querySelector("article.markdown-body") || doc.body;
+          renderedHtml = article.innerHTML;
+          try {
+            sessionStorage.setItem(CACHE_KEY, JSON.stringify({ html: renderedHtml, at: Date.now() }));
+          } catch (e) { /* ignore */ }
+        }
+      } catch (e) { /* fall through to raw markdown */ }
+    }
+
+    if (!renderedHtml) {
+      const readmeRes = await fetch(`https://raw.githubusercontent.com/${username}/${username}/main/README.md`);
+      if (!readmeRes.ok) throw new Error("no readme");
+      const readmeText = await readmeRes.text();
+      if (typeof showdown !== "undefined") {
+        const converter = new showdown.Converter({
+          tables: true,
+          tasklists: true,
+          strikethrough: true,
+          ghCodeBlocks: true,
+          ghCompatibleHeaderId: true,
+          simplifiedAutoLink: true,
+          emoji: true,
+          parseImgDimensions: true,
+          literalMidWordUnderscores: true,
+          simpleLineBreaks: false
+        });
+        renderedHtml = converter.makeHtml(readmeText);
+      } else {
+        renderedHtml = `<pre style="white-space:pre-wrap">${readmeText.replace(/</g, "&lt;")}</pre>`;
+      }
+    }
+
+    readmeContainer.innerHTML = `<div class="fade-in markdown-body">${normalizeReadme(renderedHtml)}</div>`;
   } catch (err) {
     readmeContainer.innerHTML = `<div class="fade-in"><p>Check out my repositories on <a href="https://github.com/Abhishek11-hub" target="_blank" style="color:#2563eb">GitHub</a>.</p></div>`;
   }
